@@ -244,13 +244,6 @@
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=%23732+Elcano+St.%2C+Binondo%2C+Manila%2C+MM"
   },
   {
-    "name": "Apple Lodia Marketing",
-    "region": "Manila",
-    "address": "735 Elcano St., Binondo, Manila, MM",
-    "phoneNumbers": ["0915-5670288", "0933-6262912", "0933-4633668"],
-    "mapsLink": "https://www.google.com/maps/search/?api=1&query=%23735+Elcano+St.%2C+Binondo%2C+Manila%2C+MM"
-  },
-  {
     "name": "Jimmy's Grains & Spices",
     "region": "Manila",
     "address": "711 Elcano St., Binondo, Manila, MM",
@@ -319,13 +312,6 @@
     "address": "434 Clavel St., Binondo, Manila, MM",
     "phoneNumbers": ["0998-9757650"],
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=%23434+Clavel+St.%2C+Binondo%2C+Manila%2C+MM"
-  },
-  {
-    "name": "Baby J Marketing",
-    "region": "Manila",
-    "address": "431 Clavel St., Binondo, Manila, MM",
-    "phoneNumbers": ["0915-9227700", "0917-3223928"],
-    "mapsLink": "https://www.google.com/maps/search/?api=1&query=%23431+Clavel+St.%2C+Binondo%2C+Manila%2C+MM"
   },
   {
     "name": "Herbiza Herbs and Spices Trading",
@@ -433,13 +419,6 @@
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=Block+3%2C+Unit+25%2C+Jade+Garden+Manila%2C+Honorio+Lopez+cor.+Juan+Luna+Sts.%2C+Tondo%2C+Manila%2C+MM"
   },
   {
-    "name": "Sugar Rush Trading Corporation",
-    "region": "Manila",
-    "address": "2/F 1575 Batangas St. cor. Rizal Ave., Brgy. 357, Zone 36, Sta. Cruz, Manila, MM",
-    "phoneNumbers": ["0927-5809533"],
-    "mapsLink": "https://www.google.com/maps/search/?api=1&query=2%2FF+%231575+Batangas+St.+cor.+Rizal+Ave.%2C+Brgy.+357%2C+Zone+36%2C+Sta.+Cruz%2C+Manila%2C+MM"
-  },
-  {
     "name": "Vesticore, Inc.",
     "region": "Manila",
     "address": "12/F Fuhong Commercial Bldg., 1394 Perez St., Paco, Manila, MM",
@@ -452,6 +431,20 @@
     "address": "817 Sto. Cristo St., Binondo, Manila, MM",
     "phoneNumbers": ["0956-7764933"],
     "mapsLink": "https://www.google.com/maps/place/817+Sto.+Cristo+St,+San+Nicolas,+Manila,+Metro+Manila,+Philippines/@14.6029386,120.9666958,17z/data=!3m1!4b1!4m6!3m5!1s0x3397ca0dec15a601:0xd226a0be831d157c!8m2!3d14.6029386!4d120.9692707!16s%2Fg%2F11rpzjjr4k?authuser=0&entry=ttu&g_ep=EgoyMDI1MDgxMy4wIKXMDSoASAFQAw%3D%3D"
+  },
+  {
+    "name": "Al-Mick General Merchandise",
+    "region": "Manila",
+    "address": "#1027 Carmen Planas St., Tondo, Manila, MM",
+    "phoneNumbers": ["0917-1338324"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=%231027+Carmen+Planas+St.%2C+Tondo%2C+Manila%2C+MM"
+  },
+  {
+    "name": "2447 Store",
+    "region": "Manila",
+    "address": "#2445-2447 Oroquieta St., Brgy. 263, Zone 037, Sta. Cruz, Manila, MM",
+    "phoneNumbers": ["0920-8641749"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=%232445-2447+Oroquieta+St.%2C+Brgy.+263%2C+Zone+037%2C+Sta.+Cruz%2C+Manila%2C+MM"
   },
 
   {
@@ -481,6 +474,27 @@
     "address": "#6 Leland Drive, Brgy. Balon Bato, Quezon City, MM",
     "phoneNumbers": ["0977-8235169"],
     "mapsLink": "https://www.google.com/maps/search/%236+Leland+Drive,+Brgy.+Balon+Bato,+Quezon+City,+MM/@14.6655915,121.0020818,17z/data=!3m1!4b1?authuser=0&entry=ttu&g_ep=EgoyMDI2MDUyMC4wIKXMDSoASAFQAw%3D%3D"
+  },
+  {
+    "name": "Malou Store",
+    "region": "Quezon City",
+    "address": "Balintawak Cloverleaf Market, EDSA cor. Old Samson Rd., Balintawak, Quezon City, MM",
+    "phoneNumbers": ["0917-6312367"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Balintawak+Cloverleaf+Market%2C+EDSA+cor.+Old+Samson+Rd.%2C+Balintawak%2C+Quezon+City%2C+MM"
+  },
+  {
+    "name": "Carandang Store",
+    "region": "Quezon City",
+    "address": "Stall #57, Pasilio C, Mega Quintillon Market Plaza, Ermin Garcia St. cor. EDSA, Brgy. E. Rodriguez, Quezon City, MM",
+    "phoneNumbers": ["0917-8047189", "0917-5763959", "0917-1501369"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Stall+%2357%2C+Pasilio+C%2C+Mega+Quintillon+Market+Plaza%2C+Ermin+Garcia+St.+cor.+EDSA%2C+Brgy.+E.+Rodriguez%2C+Quezon+City%2C+MM"
+  },
+  {
+    "name": "Twin Sister Variety Store",
+    "region": "Quezon City",
+    "address": "T2 47-48 Cereal Section, Commonwealth Market, Commonwealth Ave., Quezon City, MM",
+    "phoneNumbers": ["0977-0563429"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=T2+47-48+Cereal+Section%2C+Commonwealth+Market%2C+Commonwealth+Ave.%2C+Quezon+City%2C+MM"
   },
 
   {
@@ -569,18 +583,25 @@
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=%23168+Carbonium+St.%2C+Goldendale+Industrial+Complex%2C+Tinajeros%2C+Malabon+City%2C+MM"
   },
   {
-    "name": "TJU Marketing",
-    "region": "Malabon",
-    "address": "777 Gumamela St., Longos, Malabon City, MM",
-    "phoneNumbers": ["0919-0741002"],
-    "mapsLink": "https://www.google.com/maps/place/Gumamela+St,+Malabon,+Metro+Manila,+Philippines/@14.6585583,120.9557525,17z/data=!3m1!4b1!4m6!3m5!1s0x3397b44ce58d001b:0x1b863757ed4c9deb!8m2!3d14.6585531!4d120.9583274!16s%2Fg%2F11l260qj1y?authuser=0&entry=ttu&g_ep=EgoyMDI1MTAxNC4wIKXMDSoASAFQAw%3D%3D"
-  },
-  {
     "name": "Restaurant Depot",
     "region": "Pasay",
     "address": "2738 F. B. Harrison St., Brgy. 075, Pasay City, MM",
     "phoneNumbers": ["0917-8956635", "0917-1324327"],
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=%232738+F.+B.+Harrison+St.%2C+Brgy.+075%2C+Pasay+City%2C+MM"
+  },
+  {
+    "name": "Oliver Plastic Center",
+    "region": "Pasig",
+    "address": "Stall #243 Plastic Section, Pasig City Mega Market, Caruncho cor. Market Avenue, Pasig City, MM",
+    "phoneNumbers": ["0918-4203678", "0946-4396106", "0994-2879157", "0930-1243560"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Stall+%23243+Plastic+Section%2C+Pasig+City+Mega+Market%2C+Caruncho+cor.+Market+Avenue%2C+Pasig+City%2C+MM"
+  },
+  {
+    "name": "Baby Asuncion Store",
+    "region": "Pasig",
+    "address": "Stall #242 Plastic Section, Pasig City Mega Market, Caruncho cor. Market Avenue, Pasig City, MM",
+    "phoneNumbers": ["0927-9636061", "0936-1020321", "0975-2486459"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Stall+%23242+Plastic+Section%2C+Pasig+City+Mega+Market%2C+Caruncho+cor.+Market+Avenue%2C+Pasig+City%2C+MM"
   },
   {
     "name": "JAMB's Flour & Bakery Supplies Co.",
@@ -650,9 +671,9 @@
   {
     "name": "GMG Baking Station",
     "region": "Bataan",
-    "address": "95 Pablo Roman St., Poblacion, Balanga City, Bataan",
+    "address": "Narra St., Tenejero, Balanga, Bataan",
     "phoneNumbers": ["0917-6470862"],
-    "mapsLink": "https://www.google.com/maps/search/?api=1&query=%2395+Pablo+Roman+St.%2C+Poblacion%2C+Balanga+City%2C+Bataan"
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Narra+St.%2C+Tenejero%2C+Balanga%2C+Bataan"
   },
   {
     "name": "RCS Eastern Intertrade Corporation",
@@ -770,13 +791,6 @@
     "address": "Stall 2, Callangan Bldg., Bonifacio St., Centro 8, Tuguegarao City, Cagayan",
     "phoneNumbers": ["0926-1468403"],
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=Stall+%232%2C+Callangan+Bldg.%2C+Bonifacio+St.%2C+Centro+8%2C+Tuguegarao+City%2C+Cagayan"
-  },
-  {
-    "name": "Packs & Wrap Consumer Goods Trading ",
-    "region": "Cagayan",
-    "address": "Gomez cor. Taft Sts., Centro 3, Tuguegarao City, Cagayan",
-    "phoneNumbers": ["0966-4951536", "0917-5778835", "0917-1785750"],
-    "mapsLink": "https://www.google.com/maps/place/Taft+St+%26+Gomez+St,+Centro+3,+Tuguegarao+City,+Cagayan,+Philippines/@17.6141635,121.723724,17z/data=!3m1!4b1!4m6!3m5!1s0x3385842c13fc9c19:0x973d3823a4f62915!8m2!3d17.6141635!4d121.7262989!16s%2Fg%2F11gdt17p99?authuser=0&entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D"
   },
   {
     "name": "Thootea Milktea Supplies Trading",
@@ -992,6 +1006,13 @@
     "phoneNumbers": ["034-4311080", "0917-7713364"],
     "mapsLink": "https://www.google.com/maps/place/Amelia+Ave,+Barangay+40,+Bacolod,+6100+Negros+Occidental,+Philippines/@10.658797,122.9471477,17z/data=!3m1!4b1!4m6!3m5!1s0x33aed1c97c1585f1:0xffc036b4dfe964f4!8m2!3d10.658797!4d122.9497226!16s%2Fg%2F119vqwxtf?authuser=0&entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D"
   },
+  {
+    "name": "Negrense Baking & Chocolate Hub",
+    "region": "Negros Occidental",
+    "address": "Marivic Bldg., Yunque cor. Rizal Sts., La Carlota City, Negros Occidental",
+    "phoneNumbers": ["0917-1207986", "0945-7649179"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Marivic+Bldg.%2C+Yunque+cor.+Rizal+Sts.%2C+La+Carlota+City%2C+Negros+Occidental"
+  },
 
   {
     "name": "Lee Super Plaza",
@@ -1091,13 +1112,6 @@
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=%23276+P.+Burgos+St.%2C+Brgy.+37%2C+Tacloban+City%2C+Leyte"
   },
   {
-    "name": "30 Degrees Frozen Products Trading",
-    "region": "Leyte",
-    "address": "Brgy. 1 & 4, Libertad, Tacloban City, Leyte",
-    "phoneNumbers": ["0917-8088188", "0917-8880220"],
-    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Brgy.+1+%26+4%2C+Libertad%2C+Tacloban+City%2C+Leyte"
-  },
-  {
     "name": "I-njoy General Merchandize",
     "region": "Leyte",
     "address": "Rizal Ave., Brgy. 16, Tacloban City, Leyte",
@@ -1149,6 +1163,13 @@
     "mapsLink": "https://www.google.com/maps/place/New+Carcar+City+Public+Market/@10.1052713,123.6455721,18z/data=!3m1!4b1!4m6!3m5!1s0x33a97d67652298e1:0x141b67bf0b0ab480!8m2!3d10.1052687!4d123.6468596!16s%2Fg%2F1vfw9c8y?authuser=0&entry=ttu&g_ep=EgoyMDI1MTAwOC4wIKXMDSoASAFQAw%3D%3D"
   },
   {
+    "name": "D&E Marketing Co.",
+    "region": "Cebu",
+    "address": "Upper Tingub, Pagsabungan, Mandaue City, Cebu",
+    "phoneNumbers": ["0917-1356514"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Upper+Tingub%2C+Pagsabungan%2C+Mandaue+City%2C+Cebu"
+  },
+  {
     "name": "Alturas Supermarket Corporation /",
     "region": "Bohol",
     "address": "Alturas Corporate Center, North Wing, Island City Mall Bldg., Dampas District, Tagbilaran City, Bohol",
@@ -1177,18 +1198,18 @@
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=P8+Union%2C+Poblacion%2C+Dauis%2C+Bohol"
   },
   {
+    "name": "Paz Distribution, Inc.",
+    "region": "Bohol",
+    "address": "Totolan, Dauis, Bohol",
+    "phoneNumbers": ["0917-3214818"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Totolan%2C+Dauis%2C+Bohol"
+  },
+  {
     "name": "L'L Frozen Food Trading",
     "region": "Bukidnon",
     "address": "Zone 2, Airport Village, Landing, Casisang, Malaybalay City, Bukidnon",
     "phoneNumbers": ["0967-9101018"],
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=Zone+2%2C+Airport+Village%2C+Landing%2C+Casisang%2C+Malaybalay+City%2C+Bukidnon"
-  },
-  {
-    "name": "ANF Frozenhaus",
-    "region": "Bukidnon",
-    "address": "Tamin Bldg., Moreno St., Brgy. 5, Malaybalay City, Bukidnon",
-    "phoneNumbers": ["0917-8886624"],
-    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Tamin+Bldg.%2C+Moreno+St.%2C+Brgy.+5%2C+Malaybalay+City%2C+Bukidnon"
   },
 
   {
@@ -1232,6 +1253,13 @@
     "address": "U and J Bldg., Gen. Aguinaldo St., Pala-o, Iligan City, Lanao Del Norte",
     "phoneNumbers": ["0927-4953649"],
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=U+and+J+Bldg.%2C+Gen.+Aguinaldo+St.%2C+Pala-o%2C+Iligan+City%2C+Lanao+Del+Norte"
+  },
+  {
+    "name": "Dial Me Pharmacy & General Merchandise, Inc.",
+    "region": "Lanao Del Norte",
+    "address": "National Highway, Poblacion, Kolambugan, Lanao Del Norte",
+    "phoneNumbers": ["0977-8350122"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=National+Highway%2C+Poblacion%2C+Kolambugan%2C+Lanao+Del+Norte"
   },
 
   {
@@ -1392,6 +1420,13 @@
     "mapsLink": "https://www.google.com/maps/place/Johnstone+arcade/@6.1379502,125.1580527,17z/data=!3m1!4b1!4m6!3m5!1s0x32f79f0004150ea3:0xb50cc1c64db693db!8m2!3d6.1379502!4d125.1606276!16s%2Fg%2F11y434gb2l?authuser=0&entry=ttu&g_ep=EgoyMDI1MDkxNy4wIKXMDSoASAFQAw%3D%3D"
   },
   {
+    "name": "JM Food Products Trading",
+    "region": "South Cotabato",
+    "address": "Jupiter St., Sanchez Subd., Poblacion, Polomolok, South Cotabato",
+    "phoneNumbers": ["0920-3268105"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Jupiter+St.%2C+Sanchez+Subd.%2C+Poblacion%2C+Polomolok%2C+South+Cotabato"
+  },
+  {
     "name": "Lifestream Commercial",
     "region": "Davao",
     "address": "71 Carmam Bldg., Sta. Ana cor. Gempesaw St., Davao City",
@@ -1460,6 +1495,13 @@
     "address": "Dupa Bldg., Quezon St., Baywalk, Brgy. Central, Mati, Davao Oriental",
     "phoneNumbers": ["0921-3060207"],
     "mapsLink": "https://www.google.com/maps/place/Dupa+Hardware/@6.9562448,126.2055917,17z/data=!3m1!4b1!4m6!3m5!1s0x32fbc912142e54a3:0x840e2c877ded24d6!8m2!3d6.9562448!4d126.2081666!16s%2Fg%2F11gzkqlft?authuser=0&entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D"
+  },
+  {
+    "name": "F&R Variety Store",
+    "region": "Davao",
+    "address": "Tuballa St., Poblacion, Lupon, Davao Oriental",
+    "phoneNumbers": ["0997-7615836"],
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Tuballa+St.%2C+Poblacion%2C+Lupon%2C+Davao+Oriental"
   },
 
   {
@@ -1554,13 +1596,6 @@
     "address": "Pulmones St., Sta. Lucia, Pagadian City, Zamboanga Del Sur",
     "phoneNumbers": ["0909-2782882", "0912-1644208"],
     "mapsLink": "https://www.google.com/maps/search/?api=1&query=Pulmones+St.%2C+Sta.+Lucia%2C+Pagadian+City%2C+Zamboanga+Del+Sur"
-  },
-  {
-    "name": "Mr. Vendo De Zamboanga",
-    "region": "Zamboanga Del Sur",
-    "address": "G/F Yubengco Starmall, MCLL Highway, Putik, Zamboanga City, Zamboanga Del Sur",
-    "phoneNumbers": ["0917-7045644"],
-    "mapsLink": "https://www.google.com/maps/place/Yubenco+Starmall+Fine+Square/@6.9353153,122.0916754,19z/data=!4m6!3m5!1s0x325043e48015d8cb:0x19c6b2dd5b00eebc!8m2!3d6.9353146!4d122.0921776!16s%2Fg%2F11n919w86w?authuser=0&entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D"
   },
   {
     "name": "Mindpro Supermarket",
