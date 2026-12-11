@@ -17,6 +17,10 @@
   border-bottom-right-radius: 0;
 }
 
+.video-carousel__banner {
+  margin-bottom: var(--banner-gap);
+}
+
 .video-carousel__video {
   width: 100%;
   height: 650px;

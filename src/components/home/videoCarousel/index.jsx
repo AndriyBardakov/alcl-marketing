@@ -80,6 +80,13 @@ export default function VideoCarousel() {
               className="content-column col-sm-12 mx-auto"
               data-aos="fade-down"
             >
+              <img
+                src="/images/source/cheesemiss-banner.png"
+                alt="Anong kwentong CHEESEMISS mo?"
+                width={851}
+                height={315}
+                className="video-carousel__banner d-block w-100 h-auto"
+              />
               <Slider {...carouselConfig}>
                 <div>
                   <VideoFrame src="https://www.youtube.com/embed/3lflvNSRq7U?si=nXFKmRpeX32CzCX7" />

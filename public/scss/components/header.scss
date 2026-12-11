@@ -638,22 +638,21 @@ Sticky Header
   color: var(--primary-color);
 }
 
+// Keep the Home header in the layout so banner spacing starts at its bottom.
+#layout-wrapper:has(.alcl-hero) > .main-header {
+  position: sticky;
+}
+
 .alcl-hero {
-  margin-top: 150px;
-  // height: 300px;
+  --banner-gap: 50px;
+  padding-top: var(--banner-gap);
+
+  @media (max-width: 1024px) {
+    --banner-gap: 130px;
+  }
 
   @media (max-width: 767px) {
-    margin-top: 60px;
-    // height: 200px;
-    padding-top: 70px !important;
-
-    h1 {
-      font-size: 30px !important;
-    }
-
-    h2 {
-      font-size: 20px !important;
-    }
+    --banner-gap: 60px;
   }
 }
 
